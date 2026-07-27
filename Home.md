@@ -12,3 +12,6 @@ and more in-depth descriptions
 * **[[Build 2D Histogram Scatter]]**
 * **[[Extract ROIs from Scatter]]**
 * **[[Restore Scatter Mapping]]**
+
+A list of changes    
+* **[[Updates history]]**
