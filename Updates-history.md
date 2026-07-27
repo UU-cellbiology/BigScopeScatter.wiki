@@ -1,3 +1,7 @@
 ## 0.0.1 
 
-- First release. Building 2D histogram, Y axis flipping, restoring histogram parameters, histogram ROI/area filtering. 
+- first release; 
+- building 2D histogram (log/linear) for a 2-channel image;
+- opitonal Y axis flipping, custom channel names;
+- restoring histogram parameters;
+- histogram ROI/area filtering. - 
