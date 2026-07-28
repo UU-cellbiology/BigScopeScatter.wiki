@@ -13,5 +13,6 @@ and more in-depth descriptions
 * **[[Extract ROIs from Scatter]]**
 * **[[Restore Scatter Mapping]]**
 
-A list of changes    
+Development past and future:  
 * **[[Updates history]]**
+* **[[Future plans]]**
