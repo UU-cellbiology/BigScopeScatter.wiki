@@ -1,3 +1,8 @@
+## 0.0.2 (in progress)
+
+- works with time and/or z data;
+- shutting down cached object output on saving or windows closing;
+
 ## 0.0.1 
 
 - first release; 
