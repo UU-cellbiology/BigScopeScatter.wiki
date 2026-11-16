@@ -2,6 +2,7 @@
 
 - works with time and/or z data;
 - shutting down cached object output on saving or windows closing;
+- for the `ExtractROI` added options to output channels ratio + background subtraction;
 
 ## 0.0.1 
 
