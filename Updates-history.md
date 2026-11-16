@@ -1,4 +1,4 @@
-## 0.0.2 (in progress)
+## 0.0.2
 
 - works with time and/or z data;
 - shutting down cached object output on saving or windows closing;
