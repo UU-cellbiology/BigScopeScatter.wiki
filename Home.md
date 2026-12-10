@@ -6,6 +6,7 @@ Here is a list of instructions/descriptions:
 * **[[Build 2D Histogram Scatter]]**
 * **[[Extract ROIs from Scatter]]**
 * **[[Restore Scatter Mapping]]**
+* **[[How to cite]]**
 
 Development past and future:  
 * **[[Updates history]]**
