@@ -1,5 +1,8 @@
 Welcome to the **BigScopeScatter** wiki!
 
+If you are curious about the general context on  
+why this plugin is needed, see [[Motivation behind]] page.
+
 Here is a list of instructions/descriptions:    
 
 * **[[Installation]]**
