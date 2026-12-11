@@ -7,6 +7,8 @@ As an input you need to provide multi-channel (more than 2) image in:
 
 The input file can have other dimensions (like time **T** or **Z** slices or both),   
 they will all be pulled into a single histogram.    
+The size of the file is not limited by your RAM,   
+the plugin will lazy-load it in small blocks, analyze and work on next.
 
 Once a file was selected, a following menu appears:   
 <img width="420" height="561" alt="buildhist_params" src="https://github.com/user-attachments/assets/fc8faa94-b9b5-4bec-b6b8-a794fbaa72a7" />
